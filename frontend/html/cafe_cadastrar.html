@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style_cad.css">
+    <script src="../js/cafe_cadastrar.js" defer></script>
+    <title>Cadastrar Café</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a>
+
+            <span class="titulo_menu">Clientes</span>
+            <a href="./cliente_cadastrar.html">Cadastrar</a>
+            <a href="./cliente_listar.html">Listar</a>
+            <a href="./cliente_consultar.html">Consultar</a>
+            <a href="./cliente_atualizar.html">Atualizar</a>
+            <a href="./cliente_apagar.html">Apagar</a>
+            <br><br><hr><br>
+
+            <span class="titulo_menu">Cafés</span>
+            <a href="./cafe_cadastrar.html">Cadastrar</a>
+            <br><br><hr>
+        </nav>
+    </header>
+    <main>
+        <h1>Cadastrar Novo Café</h1>
+        <br>
+        <form>
+            <label for="tipo">Tipo</label><br>
+            <select id="tipo" required>
+                <option value="ARABICA">ARABICA</option>
+                <option value="ROBUSTA">ROBUSTA</option>
+                <option value="BLEND">BLEND</option>
+            </select><br><br>
+
+            <label for="peso">Peso (g)</label><br>
+            <input type="number" step="0.01" id="peso" required><br>
+
+            <label for="quantidade">Quantidade</label><br>
+            <input type="number" id="quantidade" required><br>
+
+            <label for="preco">Preço (R$)</label><br>
+            <input type="number" step="0.01" id="preco" required><br>
+
+            <label for="idCliente">Código do Cliente (idCliente)</label><br>
+            <input type="number" id="idCliente" required><br><br>
+
+            <button id="btn_cadastrar">Cadastrar Café</button><br><br>
+        </form>
+
+        <div id="resposta" class="resposta"></div>
+    </main>
+</body>
+</html>

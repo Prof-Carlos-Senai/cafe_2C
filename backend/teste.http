@@ -1,0 +1,99 @@
+### 1. Cadastrar cliente 1 - Ana
+POST http://localhost:3000/cliente
+Content-Type: application/json
+
+{
+  "nome": "Ana",
+  "email": "ana@gmail.com",
+  "cpf": "123.456.789-12",
+  "telefone": "48-98877-6655"
+}
+
+### 2. Cadastrar cliente 2 - Bruno
+POST http://localhost:3000/cliente
+Content-Type: application/json
+
+{
+  "nome": "Bruno",
+  "email": "bruno@gmail.com",
+  "cpf": "456.123.789-23",
+  "telefone": "47-95544-3322"
+}
+
+### 3. Cadastrar cliente 3 - Diego
+POST http://localhost:3000/cliente
+Content-Type: application/json
+
+{
+  "nome": "Diego",
+  "email": "diego@gmail.com",
+  "cpf": "789.456.123-34",
+  "telefone": "47-94488-7755"
+}
+
+### 4. Cadastrar cafe 1 - arabica
+POST http://localhost:3000/cafe
+Content-Type: application/json
+
+{
+  "tipo": "ARABICA",
+  "peso": 500,
+  "quantidade": 40,
+  "preco": 48.90,
+  "idCliente": 1
+}
+
+### 5. Cadastrar cafe 2 - robusta
+POST http://localhost:3000/cafe
+Content-Type: application/json
+
+{
+  "tipo": "ROBUSTA",
+  "peso": 1000,
+  "quantidade": 25,
+  "preco": 62.50,
+  "idCliente": 1
+}
+
+### 6. Cadastrar cafe 3 - blend
+POST http://localhost:3000/cafe
+Content-Type: application/json
+
+{
+  "tipo": "BLEND",
+  "peso": 250,
+  "quantidade": 60,
+  "preco": 29.70,
+  "idCliente": 2
+}
+
+### 7. Listar todos os clientes
+GET http://localhost:3000/clientes
+
+### 8. Consultar cliente por codCliente
+GET http://localhost:3000/cliente/1
+
+### 9. Atualizar cliente por codCliente
+PUT http://localhost:3000/cliente/1
+Content-Type: application/json
+
+{
+  "nome": "Ana Silva",
+  "email": "ana@gmail.com",
+  "cpf": "123.456.789-12",
+  "telefone": "48-98877-6655"
+}
+
+### 10. Cadastrar cliente 4 - Davi
+POST http://localhost:3000/cliente
+Content-Type: application/json
+
+{
+  "nome": "Davi",
+  "email": "davi@gmail.com",
+  "cpf": "788.456.123-34",
+  "telefone": "47-94488-7755"
+}
+
+### 11. Apagar cliente por codCliente
+DELETE http://localhost:3000/cliente/4

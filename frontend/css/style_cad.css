@@ -1,0 +1,55 @@
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input, button, select {
+    background-color: black;
+    border-radius: 16px;
+    text-align: center;
+    padding: 8px 4px;
+    color: white;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;
+    width: 300px;
+    font-size: 1.2rem;
+}
+
+label {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+button {
+    cursor: pointer;
+    background-color: black;
+    color: #12B844;
+    border: 2px solid white;
+    transition: 0.3s;
+}
+
+.resposta {
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Tahoma, sans-serif;
+}
+
+th {
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+th, td {
+    border: 2px solid white;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-size: 1.2rem;
+}
